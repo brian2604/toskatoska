@@ -1,0 +1,30 @@
+<app-nav></app-nav>
+
+<div class="cont">
+  <main>
+    <div class="FormContainer" id="formSoporte">
+      <h2>Soporte</h2>
+      <form>
+        <label>Nombre:</label>
+        <input type="text" placeholder="Nombre..." required />
+
+        <label>Email:</label>
+        <input type="email" placeholder="example@gmail.com..." required />
+
+        <label>Mensaje:</label>
+
+        <textarea
+          name="mensaje"
+          id="mensaje"
+          cols="30"
+          rows="10"
+          placeholder="Escribe tu mensaje aquí..."
+        ></textarea>
+
+        <button type="submit" class="Registrarme">{{ enviar() }}</button>
+      </form>
+    </div>
+  </main>
+</div>
+
+<app-footer></app-footer>
